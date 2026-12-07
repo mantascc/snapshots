@@ -923,5 +923,13 @@
     "lat": 55.6853322,
     "lng": 12.5832257,
     "originalLocation": "Kronprinsessegade 46A, Copenhagen"
+  },
+  {
+    "file": "116.webp",
+    "title": "Københavns Frihavn",
+    "date": "2026",
+    "lat": 55.7109,
+    "lng": 12.59612,
+    "originalLocation": "Orient Plads 1, Nordhavn, Copenhagen"
   }
 ]
