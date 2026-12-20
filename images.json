@@ -931,5 +931,29 @@
     "lat": 55.7109,
     "lng": 12.59612,
     "originalLocation": "Orient Plads 1, Nordhavn, Copenhagen"
+  },
+  {
+    "file": "117.webp",
+    "title": "Welcome to Copenhagen",
+    "date": "2026",
+    "lat": 55.7103222,
+    "lng": 12.5980827,
+    "originalLocation": "Pakhus 53, Orientkaj 22, Nordhavn, Copenhagen"
+  },
+  {
+    "file": "118.webp",
+    "title": "C’est le people",
+    "date": "2026",
+    "lat": 55.707642,
+    "lng": 12.553457,
+    "originalLocation": "Bolsjefabrikken yard, Ragnhildgade 1, Copenhagen"
+  },
+  {
+    "file": "119.webp",
+    "title": "Courtyard",
+    "date": "2026",
+    "lat": 55.6977389,
+    "lng": 12.5771659,
+    "originalLocation": "Near Sortedamskolen, Østerbro, Copenhagen (approximate)"
   }
 ]
