@@ -955,5 +955,45 @@
     "lat": 55.6977389,
     "lng": 12.5771659,
     "originalLocation": "Near Sortedamskolen, Østerbro, Copenhagen (approximate)"
+  },
+  {
+    "file": "120.webp",
+    "title": "103 Street",
+    "date": "2026",
+    "lat": 40.799419,
+    "lng": -73.968158,
+    "originalLocation": "103rd Street and Broadway subway station, Manhattan"
+  },
+  {
+    "file": "121.webp",
+    "title": "Radio City",
+    "date": "2026",
+    "lat": 40.760062,
+    "lng": -73.979837,
+    "originalLocation": "Radio City Music Hall, 1260 Sixth Avenue, Manhattan"
+  },
+  {
+    "file": "122.webp",
+    "title": "Emergency",
+    "date": "2026",
+    "lat": 40.805705,
+    "lng": -73.961445,
+    "originalLocation": "Mount Sinai Morningside, Amsterdam Avenue near West 114th Street, Manhattan (approximate)"
+  },
+  {
+    "file": "123.webp",
+    "title": "Globe Slicers",
+    "date": "2026",
+    "lat": 40.723472,
+    "lng": -73.993248,
+    "originalLocation": "266 Bowery, Manhattan"
+  },
+  {
+    "file": "124.webp",
+    "title": "Studio 54",
+    "date": "2026",
+    "lat": 40.764354,
+    "lng": -73.98378,
+    "originalLocation": "Studio 54, 254 West 54th Street, Manhattan"
   }
 ]
