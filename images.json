@@ -995,5 +995,21 @@
     "lat": 40.764354,
     "lng": -73.98378,
     "originalLocation": "Studio 54, 254 West 54th Street, Manhattan"
+  },
+  {
+    "file": "125.webp",
+    "title": "Pizza",
+    "date": "2026",
+    "lat": 40.7593,
+    "lng": -73.9955,
+    "originalLocation": "West 42nd Street near 10th Avenue and Playwrights Horizons, Manhattan (approximate)"
+  },
+  {
+    "file": "126.webp",
+    "title": "W.100 Variety Store",
+    "date": "2026",
+    "lat": 40.794836,
+    "lng": -73.963955,
+    "originalLocation": "23 West 100th Street, Manhattan"
   }
 ]
