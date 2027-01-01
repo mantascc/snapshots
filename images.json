@@ -997,19 +997,19 @@
     "originalLocation": "Studio 54, 254 West 54th Street, Manhattan"
   },
   {
-    "file": "125.webp",
-    "title": "The Bedford",
-    "date": "2026",
-    "lat": 40.720102,
-    "lng": -73.95567,
-    "originalLocation": "110 Bedford Avenue, Williamsburg, Brooklyn"
-  },
-  {
     "file": "126.webp",
     "title": "W.100 Variety Store",
     "date": "2026",
     "lat": 40.794836,
     "lng": -73.963955,
     "originalLocation": "23 West 100th Street, Manhattan"
+  },
+  {
+    "file": "125.webp",
+    "title": "The Bedford",
+    "date": "2026",
+    "lat": 40.720102,
+    "lng": -73.95567,
+    "originalLocation": "110 Bedford Avenue, Williamsburg, Brooklyn"
   }
 ]
